@@ -63,7 +63,9 @@ hotfix: 프로덕션 버그/에러 해결 브랜치로 `main`에서 분기
 
 **피쳐 브랜치 naming**
 
-> feat/issue#
+`feat/#issuenum`
+
+> 예: feat/#15
 
 <br>
 
