@@ -3,18 +3,21 @@
 - ### [팀 노션](https://www.notion.so/2-54cfdfd05cd64f8c8e09ef1b471bc41c)
 - ### [와이어프레임(준비중)]()
 - ### [API docs(준비중)]()
-- ### [FE 개발 백로그(준비중)](https://docs.google.com/spreadsheets/d/1POoMthLllRsX-x9UF9H1WbqtNCU0eMhXnEEkeEz4BNU/edit#gid=0)
+- ### [FE 개발 백로그(개선중)](https://docs.google.com/spreadsheets/d/1POoMthLllRsX-x9UF9H1WbqtNCU0eMhXnEEkeEz4BNU/edit#gid=0)
 
 ## ❗ Rule
 
-- ### [팀 그라운드 룰(수정중)]()
+- ### [팀 그라운드 룰(추가중)](https://github.com/gachimind/frontend/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-- ### [Git & Github 컨벤션]()
+- ### [Git & Github 컨벤션](https://github.com/gachimind/frontend/wiki/Git-&-Github-Convention)
 
-- ### [FE Code 컨벤션]()
+- ### [FE Code 컨벤션(준비중)]()
 
 
 ## 💥 개발일지
 
 - ### ㅇ
 
+## 🤔 회고록
+
+- ### ㅇ
