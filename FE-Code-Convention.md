@@ -61,6 +61,25 @@
 
 <br>
 
+## Import Rule
+
+🔥 TODO: ESLINT 설정하기!!
+
+- [reference](https://manurana.medium.com/organizing-imports-in-react-and-react-native-faf982a3a3b5)
+
+1. 시스템 라이브러리, 외부 라이브러리, 내부 프로젝트 import로 그룹화한다. (각 그룹 사이에 빈 줄로 시각적인 분리)
+2. 그룹 내에선 import의 source 별로 다시 sort 해준다.
+3. 2번에서 source별 import를 다시 sort 해준다.
+
+
+<br>
+
+## Styled-component naming
+
+- 협의중
+
+<br>
+
 ## 파일
 
 - 컴포넌트가 아닌 `자바스크립트 파일`은 `camelCase`로 작성
@@ -104,24 +123,5 @@
 
 구조에 얽매이지 말고 자유롭게 생성하여 구성하되 비슷한 것들 끼리 모여있나 잘 생각해볼 것!
 
-
-<br>
-
-## Import Rule
-
-🔥 TODO: ESLINT 설정하기!!
-
-- [reference](https://manurana.medium.com/organizing-imports-in-react-and-react-native-faf982a3a3b5)
-
-1. 시스템 라이브러리, 외부 라이브러리, 내부 프로젝트 import로 그룹화한다. (각 그룹 사이에 빈 줄로 시각적인 분리)
-2. 그룹 내에선 import의 source 별로 다시 sort 해준다.
-3. 2번에서 source별 import를 다시 sort 해준다.
-
-
-<br>
-
-## Styled-component naming
-
-- 협의중
 
 
