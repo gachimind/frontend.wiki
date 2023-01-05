@@ -19,6 +19,8 @@
 
 ## ESlint 설정 with Typescript
 
+**설치**
+
 ```
 eslint 
 prettier
@@ -28,3 +30,13 @@ eslint-config-prettier // prettier와 충돌을 일으키는 ESLint 규칙들을
 eslint-plugin-prettier // Prettier에서 인식하는 코드상의 포맷 오류를 ESLint 오류로 출력
 ```
 
+**설정**
+
+```
+    "react/react-in-jsx-scope": "off",
+    "react/function-component-definition": "off",
+    "@typescript-eslint/explicit-function-return-type": "off",
+    "@typescript-eslint/explicit-module-boundary-types": "off",
+    "@typescript-eslint/no-explicit-any": "off",
+    "@typescript-eslint/strict-boolean-expressions": "off"
+```
