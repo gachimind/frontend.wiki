@@ -8,7 +8,7 @@
 
 ## ❗ Rule
 
-- ### [팀 그라운드 룰(추가중)](https://github.com/gachimind/frontend/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- ### [팀 그라운드 룰](https://github.com/gachimind/frontend/wiki/%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 - ### [Git & Github 컨벤션](https://github.com/gachimind/frontend/wiki/Git-&-Github-Convention)
 
