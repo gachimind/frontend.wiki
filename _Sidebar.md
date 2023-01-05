@@ -1,7 +1,8 @@
 ## 📚  Project
 
 - ### [팀 노션](https://www.notion.so/2-54cfdfd05cd64f8c8e09ef1b471bc41c)
-- ### [와이어프레임(준비중)]()
+- ### [와이어프레임 v0.0.1](https://www.figma.com/file/UQvg0cNzFvdZZ4i7bSDiMU/%EA%B8%B0%ED%9A%8D%ED%9A%8C%EC%9D%98?node-id=0%3A1&t=Dox8ieGJChOvQfa0-0)
+- ### [화면설계서 v0.0.1](https://docs.google.com/presentation/d/SoLfT06vCvw4EmkdCOc5F3H9lj8JY033zlW_WkWbELg/edit?usp=sharing)
 - ### [API docs(준비중)]()
 - ### [FE 개발 백로그(개선중)](https://docs.google.com/spreadsheets/d/1POoMthLllRsX-x9UF9H1WbqtNCU0eMhXnEEkeEz4BNU/edit#gid=0)
 
@@ -11,7 +12,7 @@
 
 - ### [Git & Github 컨벤션](https://github.com/gachimind/frontend/wiki/Git-&-Github-Convention)
 
-- ### [FE Code 컨벤션(준비중)]()
+- ### [FE Code 컨벤션(추가중)](https://github.com/gachimind/frontend/wiki/FE-Code-Convention)
 
 
 ## 💥 개발일지
