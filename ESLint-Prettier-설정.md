@@ -40,3 +40,5 @@ eslint-plugin-prettier // Prettier에서 인식하는 코드상의 포맷 오류
     "@typescript-eslint/no-explicit-any": "off",
     "@typescript-eslint/strict-boolean-expressions": "off"
 ```
+
+필요시 추가
