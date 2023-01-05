@@ -51,7 +51,7 @@ TEST: 테스트 코드 수정에 대한 커밋
 
 <br>
 
-## Branche
+## Branch
 
 > `gitflow`를 따름
 
