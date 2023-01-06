@@ -124,4 +124,16 @@
 구조에 얽매이지 말고 자유롭게 생성하여 구성하되 비슷한 것들 끼리 모여있나 잘 생각해볼 것!
 
 
+<br>
+
+## Type
+
+- 컴포넌트 `props` 타입을 커스텀해 정의할 때는 `Props` 를 뒤에 붙입니다.
+
+`EX) Button 컴포넌트의 props 타입 이름은 ButtonProps`
+
+- Api Request, Response 에 대응되는 타입을 커스텀하여 정의할 때는 `Request`, `Response`를 뒤에 붙입니다.
+
+
+
 
