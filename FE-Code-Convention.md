@@ -76,7 +76,29 @@
 
 ## Styled-component naming
 
-- 협의중
+
+**Styled~~ 붙이기 금지, ~~Wrapper 금지**
+
+> 예시
+
+```
+div 태그: '컴포넌트명'Box
+section 태그: '컴포넌트명'Section
+ul 태그: '컴포넌트명'List
+li 태그: '컴포넌트명'Item
+p 태그: '컴포넌트명'Paragraph
+span 태그: '컴포넌트명'Span
+```
+
+**`div`는 반드시 지키도록 하며** 그 외에는 역할과 의미만 잘 부여되면 됨
+
+- `wrapper`, `wrap`, `div` 등 일관적이지 않은 사용으로 가독성을 저해하는 상황을 막아보고자함입니다.
+- 컴포넌트에서 무슨 역할을 하는 styled-component인지 명확하게 나타내줄수만 있다면 OK!
+
+**최상위 컴포넌트에는 `컴포넌트명`+`layout`을 붙임**
+
+- 최상위 컴포넌트의 경우 네이밍 하기가 애매한데 `Styled`, `St`, `Wrapper` 등 일관적이지 않은 사용을 막기 위함입니다.
+
 
 <br>
 
@@ -104,7 +126,8 @@
 │       ├── apis # axios apis, axios instance
 │       ├── redux # redux store 관리
 │       ├── pages # page
-│       ├── styles # 공통 스타일
+│       ├── types # 공공재 타입 관리
+│       ├── styles # 공공재 스타일
 │       ├── utils # 두루 사용될 공공재 함수
 │       └── constants # 두루 사용될 공공재 상수
 ``` 
