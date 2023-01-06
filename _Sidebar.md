@@ -12,7 +12,7 @@
 
 - ### [Git & Github 컨벤션](https://github.com/gachimind/frontend/wiki/Git-&-Github-Convention)
 
-- ### [FE Code 컨벤션(추가중)](https://github.com/gachimind/frontend/wiki/FE-Code-Convention)
+- ### [FE Code 컨벤션](https://github.com/gachimind/frontend/wiki/FE-Code-Convention)
 
 - ### [Eslint & Prettier & Typescript (추가중)](https://github.com/gachimind/frontend/wiki/ESLint-Prettier-%EC%84%A4%EC%A0%95)
 
