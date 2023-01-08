@@ -14,5 +14,5 @@
 
 - ### [FE Code 컨벤션](https://github.com/gachimind/frontend/wiki/FE-Code-Convention)
 
-- ### [Eslint & Prettier & Typescript (추가중)](https://github.com/gachimind/frontend/wiki/ESLint-Prettier-%EC%84%A4%EC%A0%95)
+- ### [Eslint & Prettier(추가중)](https://github.com/gachimind/frontend/wiki/ESLint-Prettier-%EC%84%A4%EC%A0%95)
 
