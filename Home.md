@@ -1,1 +1,0 @@
-gachimind frontend 위키
