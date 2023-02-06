@@ -5,7 +5,7 @@
 - ### [와이어프레임 v0.0.1](https://www.figma.com/file/UQvg0cNzFvdZZ4i7bSDiMU/%EA%B8%B0%ED%9A%8D%ED%9A%8C%EC%9D%98?node-id=0%3A1&t=Dox8ieGJChOvQfa0-0)
 - ### [화면설계서 v0.0.1](https://docs.google.com/presentation/d/1SoLfT06vCvw4EmkdCOc5F3H9lj8JY033zlW_WkWbELg/edit?usp=sharing)
 - ### [FE 개발 백로그](https://docs.google.com/spreadsheets/d/1POoMthLllRsX-x9UF9H1WbqtNCU0eMhXnEEkeEz4BNU/edit#gid=0)
-- ### [FE 기술 스택]()
+- ### [FE 기술 스택](https://github.com/gachimind/frontend/wiki/FE-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 
 ## ❗ Rule
 
