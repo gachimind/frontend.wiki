@@ -41,4 +41,20 @@ eslint-plugin-prettier // Prettier에서 인식하는 코드상의 포맷 오류
     "@typescript-eslint/strict-boolean-expressions": "off"
 ```
 
-필요시 추가
+
+## Import Order 지정
+
+> 이전 프로젝트의 경험들에서 하나의 컴포넌트가 많은 것들을 import해서 사용할 때 규칙없이 아무렇게나 꼬여있어 무엇을 활용하고 있는지 식별하기 어려웠던 점에 대해 이야기 했고 개선하기 위해 eslint에서 import order 설정을 했다.
+
+`eslint-plugin-import` 사용
+
+**순서**
+
+- 내부모듈(또는 리액트 관련) EX) react, react-router, react-router-dom
+- 외부 라이브러리 모듈
+- 내부 파일 모듈 (type-alias)
+- 내부 컴포넌트 모듈 (type-alias)
+- 내부 타입 모듈 (type-alias)
+- sibiling 등 내부 모듈 (non - type-alias)
+
+
