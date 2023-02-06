@@ -38,7 +38,6 @@ eslint-plugin-prettier // Prettier에서 인식하는 코드상의 포맷 오류
     "@typescript-eslint/explicit-function-return-type": "off",
     "@typescript-eslint/explicit-module-boundary-types": "off",
     "@typescript-eslint/no-explicit-any": "off",
-    "@typescript-eslint/strict-boolean-expressions": "off"
 ```
 
 
