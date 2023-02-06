@@ -1,6 +1,7 @@
 ## 📚  Project
 
 - ### [팀 노션](https://www.notion.so/2-54cfdfd05cd64f8c8e09ef1b471bc41c)
+- ### [팀 칸반보드](https://github.com/orgs/gachimind/projects/1)
 - ### [Figma 디자인](https://www.figma.com/file/G3t7s1x1skqg8UPWzfHvHO/%ED%95%AD%ED%95%B499-E%EB%B0%98-2%EC%A1%B0?node-id=0%3A1)
 - ### [와이어프레임 v0.0.1](https://www.figma.com/file/UQvg0cNzFvdZZ4i7bSDiMU/%EA%B8%B0%ED%9A%8D%ED%9A%8C%EC%9D%98?node-id=0%3A1&t=Dox8ieGJChOvQfa0-0)
 - ### [화면설계서 v0.0.1](https://docs.google.com/presentation/d/1SoLfT06vCvw4EmkdCOc5F3H9lj8JY033zlW_WkWbELg/edit?usp=sharing)
