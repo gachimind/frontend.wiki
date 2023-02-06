@@ -30,7 +30,7 @@ eslint-config-prettier // prettier와 충돌을 일으키는 ESLint 규칙들을
 eslint-plugin-prettier // Prettier에서 인식하는 코드상의 포맷 오류를 ESLint 오류로 출력
 ```
 
-**설정**
+**부가적인 완화 설정**
 
 ```
     "react/react-in-jsx-scope": "off",
