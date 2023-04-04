@@ -19,11 +19,13 @@
 - ### [Eslint & Prettier](https://github.com/gachimind/frontend/wiki/ESLint-Prettier-%EC%84%A4%EC%A0%95)
 
 ## 📖 학습 & 트러블 슈팅
-
-- ### [Github actions, S3, CloudFront로 리액트 배포하기](https://velog.io/@pds0309/Day37-Github-actions-S3-CloudFront-Route53%EC%9C%BC%EB%A1%9C-React-CICD%ED%95%98%EA%B8%B0)
-- ### [Json-server로 백엔드 api 개발 의존도 줄여보기](https://velog.io/@heayounchoi/230114-%ED%95%AD%ED%95%B499-69%EC%9D%BC%EC%B0%A8-json-server)
-- ### [스토리북 도입하기(준비중)]()
-- ### [RTK 쿼리 사용하기](https://velog.io/@heayounchoi/230116-%ED%95%AD%ED%95%B499-71%EC%9D%BC%EC%B0%A8-RTK-Query)
-- ### [미디어 스트림 교환 문제 해결하기](https://github.com/gachimind/frontend/wiki/%EB%AF%B8%EB%94%94%EC%96%B4-%EC%8A%A4%ED%8A%B8%EB%A6%BC-%EA%B5%90%ED%99%98-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
-- ### [일부 네트워크 환경에서 peer 연결이 안되는 문제 feat.TURN](https://github.com/gachimind/frontend/wiki/%EC%9D%BC%EB%B6%80-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C-peer-%EC%97%B0%EA%B2%B0%EC%9D%B4-%EC%95%88%EB%90%98%EB%8A%94-%EB%AC%B8%EC%A0%9C-feat.TURN)
-- ### [TURN 서버를 구축해보자(준비중)]()
+- ### [(혜연) webSocket,webRTC](https://velog.io/@heayounchoi/221231-%ED%95%AD%ED%95%B499-55%EC%9D%BC%EC%B0%A8-Web-Socket-vs-Web-RTC)
+- ### [(혜연) Json-server로 백엔드 api 개발 의존도 줄여보기](https://velog.io/@heayounchoi/230114-%ED%95%AD%ED%95%B499-69%EC%9D%BC%EC%B0%A8-json-server)
+- ### [(혜연) RTK Query 사용해보기](https://velog.io/@heayounchoi/230116-%ED%95%AD%ED%95%B499-71%EC%9D%BC%EC%B0%A8-RTK-Query)
+- ### [(혜연) RTK Query에서 axios request interceptor처럼 요청하기](https://velog.io/@heayounchoi/230118-%ED%95%AD%ED%95%B499-73%EC%9D%BC%EC%B0%A8-RTK-Query-Axios-interceptor%EC%B2%98%EB%9F%BC-%EC%93%B0%EA%B8%B0)
+- ### [(동석) websocket, socket.io](https://velog.io/@pds0309/WebSocketsocket.io)
+- ### [(동석) cra,typescript에서 import alias 설정하기](https://velog.io/@pds0309/craco%EB%A1%9C-%EA%B2%BD%EB%A1%9C-alias-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
+- ### [(동석) Github actions, S3, CloudFront로 리액트 배포하기](https://velog.io/@pds0309/Day37-Github-actions-S3-CloudFront-Route53%EC%9C%BC%EB%A1%9C-React-CICD%ED%95%98%EA%B8%B0)
+- ### [(동석) 미디어 스트림 교환 문제 해결하기](https://github.com/gachimind/frontend/wiki/%EB%AF%B8%EB%94%94%EC%96%B4-%EC%8A%A4%ED%8A%B8%EB%A6%BC-%EA%B5%90%ED%99%98-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0)
+- ### [(동석) 브라우저에서 오디오는 자동재생 될 수 없다!](https://velog.io/@pds0309/%EC%82%AC%EC%9A%B4%EB%93%9C)
+- ### [(동석) 일부 클라이언트에서 p2p 연결이 안된다! - TURN 서버 구현하기](https://velog.io/@pds0309/react-Multi-State-Toggle-Button-%EB%A7%8C%EB%93%A4%EA%B8%B0)
